@@ -11,7 +11,7 @@
 ## Escenario aleatorio
 
 
-| Escenario| Prueba|Modulo|
+| Escenario| Prueba|Módulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
 | pruebas_aleatorias-Post-scenario_1|Random Data: Create, Publish and Delete a new Draft with an One character |Post|
 | pruebas_aleatorias-Post-scenario_2|Random Data: Create, Publish and Delete a new Draft with a hacker phrase  |Post|
@@ -29,7 +29,7 @@
 
 ## Escenario pool de datos a-priori
 
-| Escenario| Prueba|Modulo|
+| Escenario| Prueba|Módulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
 | pruebas_apriori-Post-scenario_1|Random Data Apriori: Create, Publish and Delete a new Draft with an One character |Post|
 | pruebas_apriori-Post-scenario_2|Random Data Apriori: Create, Publish and Delete a new Draft with a word  |Post|
@@ -45,7 +45,7 @@
 
 ## Escenario pool de datos (pseudo) aleatorio dinámico
 
-| Escenario| Prueba|Modulo|
+| Escenario| Prueba|Módulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
 | pruebas_pseudoaleatorias-Post-scenario_1|Pseudorandom: Create, Publish and Delete a new Draft with One character |Post|
 | pruebas_pseudoaleatorias-Post-scenario_2|Pseudorandom: Create, Publish and Delete a new Draft with Numbers  |Post|
