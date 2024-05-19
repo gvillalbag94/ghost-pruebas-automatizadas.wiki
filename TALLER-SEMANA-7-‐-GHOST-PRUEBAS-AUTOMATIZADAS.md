@@ -23,6 +23,16 @@
 | pruebas_aleatorias-Post-scenario_8|Random Data: Create, Edit and Delete a new Draft with an multiple characters |Post|
 | pruebas_aleatorias-Post-scenario_9|Random Data: Create, Edit and Delete a new Draft with Numbers  |Post|
 | pruebas_aleatorias-Post-scenario_10|Random Data: Create, Edit and Delete a new Draft with an Real register |Post|
+| pruebas_aleatorias-pages-escenario_1|Random Data: Crear una Page con un caracter alfabético |Pages|
+| pruebas_aleatorias-pages-escenario_2|Random Data: Crear una Page con una palabra alfabético |Pages|
+| pruebas_aleatorias-pages-escenario_3|Random Data: Crear una Page con 10 palabras alfabeticas |Pages|
+| pruebas_aleatorias-pages-escenario_4|Random Data: Crear una Page con un caracter numerico |Pages|
+| pruebas_aleatorias-pages-escenario_5|Random Data: Crear una Page con un caracter especial |Pages|
+| pruebas_aleatorias-pages-escenario_6|Random Data: Crear una Page con una palabra alfanumerica de 5 a 10 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_7|Random Data: Crear una Page con una palabra hexadecimal de 10 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_8|Random Data: Crear una Page con una palabra alfanumerica con caracteres especiales de 15 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_9|Random Data: Crear una Page con una palabra basada en una url |Pages|
+| pruebas_aleatorias-pages-escenario_10|Random Data: Crear una Page con un emoji aleatoria |Pages|
 
 
 
@@ -31,17 +41,26 @@
 
 | Escenario| Prueba|Módulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
-| pruebas_apriori-Post-scenario_1|Random Data Apriori: Create, Publish and Delete a new Draft with  One character |Post|
-| pruebas_apriori-Post-scenario_2|Random Data Apriori: Create, Publish and Delete a new Draft with a word  |Post|
-| pruebas_apriori-Post-scenario_3|Random Data Apriori: Create, Publish and Delete a new Draft with a phrase |Post|
-| pruebas_apriori-Post-scenario_4|Random Data Apriori: Create, Publish and Delete a new Draft with a Number |Post|
-| pruebas_apriori-Post-scenario_5|Random Data Apriori: Create, Publish and Delete a new Draft without subtitle  |Post|
-| pruebas_apriori-Post-scenario_6|Random Data Apriori: Create, Edit and Delete a new Draft with alphanumeric |Post|
-| pruebas_apriori-Post-scenario_7|Random Data Apriori: Create, Edit and Delete a new Draft with a Numbers |Post|
-| pruebas_apriori-Post-scenario_8|Random Data Apriori: Create, Edit and Delete a new Draft with emails |Post|
-| pruebas_apriori-Post-scenario_9|Random Data Apriori: Create, Edit and Delete a new Draft with Urls  |Post|
-| pruebas_apriori-Post-scenario_10|Random Data Apriori: Create, Edit and Delete a new Draft with Real Data |Post|
-
+| pruebas_apriori-Post-scenario_1|Data Apriori: Create, Publish and Delete a new Draft with  One character |Post|
+| pruebas_apriori-Post-scenario_2|Data Apriori: Create, Publish and Delete a new Draft with a word  |Post|
+| pruebas_apriori-Post-scenario_3|Data Apriori: Create, Publish and Delete a new Draft with a phrase |Post|
+| pruebas_apriori-Post-scenario_4|Data Apriori: Create, Publish and Delete a new Draft with a Number |Post|
+| pruebas_apriori-Post-scenario_5|Data Apriori: Create, Publish and Delete a new Draft without subtitle  |Post|
+| pruebas_apriori-Post-scenario_6|Data Apriori: Create, Edit and Delete a new Draft with alphanumeric |Post|
+| pruebas_apriori-Post-scenario_7|Data Apriori: Create, Edit and Delete a new Draft with a Numbers |Post|
+| pruebas_apriori-Post-scenario_8|Data Apriori: Create, Edit and Delete a new Draft with emails |Post|
+| pruebas_apriori-Post-scenario_9|Data Apriori: Create, Edit and Delete a new Draft with Urls  |Post|
+| pruebas_apriori-Post-scenario_10|Data Apriori: Create, Edit and Delete a new Draft with Real Data |Post|
+| pruebas_aleatorias-pages-escenario_1|Data Apriori: Crear una Page con un caracter alfabético |Pages|
+| pruebas_aleatorias-pages-escenario_2|Data Apriori: Crear una Page con una palabra alfabético |Pages|
+| pruebas_aleatorias-pages-escenario_3|Data Apriori: Crear una Page con 10 palabras alfabeticas |Pages|
+| pruebas_aleatorias-pages-escenario_4|Data Apriori: Crear una Page con un caracter numerico |Pages|
+| pruebas_aleatorias-pages-escenario_5|Data Apriori: Crear una Page con un caracter especial |Pages|
+| pruebas_aleatorias-pages-escenario_6|Data Apriori: Crear una Page con una palabra alfanumerica de 5 a 10 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_7|Data Apriori: Crear una Page con una palabra hexadecimal de 10 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_8|Data Apriori: Crear una Page con una palabra alfanumerica con caracteres especiales de 15 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_9|Data Apriori: Crear una Page con una palabra basada en una url |Pages|
+| pruebas_aleatorias-pages-escenario_10|Data Apriori: Crear una Page con un emoji aleatoria |Pages|
 
 ## Escenario pool de datos (pseudo) aleatorio dinámico 
 
@@ -57,5 +76,14 @@
 | pruebas_pseudoaleatorias-Post-scenario_8|Pseudorandom: Create, Publish and Delete a new Draft with Blunde ID |Post|
 | pruebas_pseudoaleatorias-Post-scenario_9|Pseudorandom: Create, Publish and Delete a new Draft with Paragraph  |Post|
 | pruebas_pseudoaleatorias-Post-scenario_10|Pseudorandom: Create, Publish and Delete a new Draft with Encrypt register |Post|
-
+| pruebas_aleatorias-pages-escenario_1|Pseudorandom: Crear una Page con un caracter alfabético |Pages|
+| pruebas_aleatorias-pages-escenario_2|Pseudorandom: Crear una Page con una palabra alfabético |Pages|
+| pruebas_aleatorias-pages-escenario_3|Pseudorandom: Crear una Page con 10 palabras alfabeticas |Pages|
+| pruebas_aleatorias-pages-escenario_4|Pseudorandom: Crear una Page con un caracter numerico |Pages|
+| pruebas_aleatorias-pages-escenario_5|Pseudorandom: Crear una Page con un caracter especial |Pages|
+| pruebas_aleatorias-pages-escenario_6|Pseudorandom: Crear una Page con una palabra alfanumerica de 5 a 10 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_7|Pseudorandom: Crear una Page con una palabra hexadecimal de 10 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_8|Pseudorandom: Crear una Page con una palabra alfanumerica con caracteres especiales de 15 caracteres |Pages|
+| pruebas_aleatorias-pages-escenario_9|Pseudorandom: Crear una Page con una palabra basada en una url |Pages|
+| pruebas_aleatorias-pages-escenario_10|Pseudorandom: Crear una Page con un emoji aleatoria |Pages|
 
