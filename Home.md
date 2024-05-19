@@ -13,16 +13,16 @@
 
 | Escenario| Prueba|Modulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
-| Post-scenario_1|Create, Publish and Delete a new Draft with an One character |Post-Draft|
-| Post-scenario_2|Create, Publish and Delete a new Draft with a hacker phrase  |Post-Draft|
-| Post-scenario_3|Create, Publish and Delete a new Draft with an multiple character |Post-Draft|
-| Post-scenario_4|Create, Publish and Delete a new Draft with Numbers |Post-Draft|
-| Post-scenario_5|Create, Publish and Delete a new Draft with an Real register  |Post-Draft|
-| Post-scenario_6|Create, Edit and Delete a new Draft with one character |Post-Draft|
-| Post-scenario_7|Create, Edit and Delete a new Draft with a hacker phrase |Post-Draft|
-| Post-scenario_8|Create, Edit and Delete a new Draft with an multiple characters |Post-Draft|
-| Post-scenario_9|Create, Edit and Delete a new Draft with Numbers  |Post-Draft|
-| Post-scenario_10|Create, Edit and Delete a new Draft with an Real register |Post-Draft|
+| e2e-Post-scenario_1|Random Data: Create, Publish and Delete a new Draft with an One character |Post-Draft|
+| e2e-Post-scenario_2|Random Data: Create, Publish and Delete a new Draft with a hacker phrase  |Post-Draft|
+| e2e-Post-scenario_3|Random Data: Create, Publish and Delete a new Draft with an multiple character |Post-Draft|
+| e2e-Post-scenario_4|Random Data: Create, Publish and Delete a new Draft with Numbers |Post-Draft|
+| e2e-Post-scenario_5|Random Data: Create, Publish and Delete a new Draft with an Real register  |Post-Draft|
+| e2e-Post-scenario_6|Random Data: Create, Edit and Delete a new Draft with one character |Post-Draft|
+| e2e-Post-scenario_7|Random Data: Create, Edit and Delete a new Draft with a hacker phrase |Post-Draft|
+| e2e-Post-scenario_8|Random Data: Create, Edit and Delete a new Draft with an multiple characters |Post-Draft|
+| e2e-Post-scenario_9|Random Data: Create, Edit and Delete a new Draft with Numbers  |Post-Draft|
+| e2e-Post-scenario_10|Random Data: Create, Edit and Delete a new Draft with an Real register |Post-Draft|
 
 
 
