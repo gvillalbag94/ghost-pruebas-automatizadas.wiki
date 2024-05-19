@@ -8,7 +8,7 @@
 | Tags           | Esta funcionalidad permite la gestión de etiquetas en la aplicación.                                                                                   | Leonardo Cardenas    |
 | Posts          | Esta funcionalidad permite la creación, edición y gestión de publicaciones en la aplicación.                                                         | Víctor Duarte        |
 
-## Escenario aleatorio
+## Escenario aleatorio FAKER
 
 
 | Escenario| Prueba|Módulo|
@@ -43,7 +43,7 @@
 | pruebas_apriori-Post-scenario_10|Random Data Apriori: Create, Edit and Delete a new Draft with Real Data |Post|
 
 
-## Escenario pool de datos (pseudo) aleatorio dinámico
+## Escenario pool de datos (pseudo) aleatorio dinámico 
 
 | Escenario| Prueba|Módulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
