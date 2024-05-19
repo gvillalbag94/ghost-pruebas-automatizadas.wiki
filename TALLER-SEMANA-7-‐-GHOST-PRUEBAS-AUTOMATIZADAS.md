@@ -43,6 +43,16 @@
 | Pruebas aleatorias (Faker) Members Escenario 8|Edición de un member con nombre vacio (Aleatoria) |Members|
 | Pruebas aleatorias (Faker) Members Escenario 9|Edición de un member con nombre con caracteres especiales (Aleatoria)  |Members|
 | Pruebas aleatorias (Faker) Members Escenario 10|Edición de un member con email incorrecto (Aleatoria) |Members|
+| pruebas_aleatorias-tags-Escenario1|Crear tag con el minimo de caracteres |Tags|
+| pruebas_aleatorias-tags-Escenario2|Generar una descripcion con el limite de caracteres permitidos  |Tags|
+| pruebas_aleatorias-tags-Escenario3|Generar una descripcion mayor al limite de caracteres permitidos |Tags|
+| pruebas_aleatorias-tags-Escenario4|Generar un slug con el minimo de caracteres permitidos |Tags|
+| pruebas_aleatorias-tags-Escenario5|Generar un slug con el limite de caracteres permitidos  |Tags|
+| pruebas_aleatorias-tags-Escenario6|Generar un slug mayor al limite de caracteres permitidos |Tags|
+| pruebas_aleatorias-tags-Escenario7|Generar un color valido |Tags|
+| pruebas_aleatorias-tags-Escenario8|Generar un color invalido |Tags|
+| pruebas_aleatorias-tags-Escenario9|Generar un nombre de un tag con el limite de caracteres permitidos  |Tags|
+| pruebas_aleatorias-tags-Escenario10|Generar un nombre de un tag mayor al limite de caracteres permitidos |Tags|
 
 
 
@@ -81,6 +91,16 @@
 | Pruebas a priori (JSON) Members Escenario 8|Edición de un member con nombre vacio (A priori) |Members|
 | Pruebas a priori (JSON) Members Escenario 9|Edición de un member con nombre con caracteres especiales (A priori)  |Members|
 | Pruebas a priori (JSON) Members Escenario 10|Edición de un member con email incorrecto (A priori) |Members|
+| pruebas_apriori-tags-Escenario1|Crear tag con el minimo de caracteres |Tags|
+| pruebas_apriori-tags-Escenario2|Generar una descripcion con el limite de caracteres permitidos  |Tags|
+| pruebas_apriori-tags-Escenario3|Generar una descripcion mayor al limite de caracteres permitidos |Tags|
+| pruebas_apriori-tags-Escenario4|Generar un slug con el minimo de caracteres permitidos |Tags|
+| pruebas_apriori-tags-Escenario5|Generar un slug con el limite de caracteres permitidos  |Tags|
+| pruebas_apriori-tags-Escenario6|Generar un slug mayor al limite de caracteres permitidos |Tags|
+| pruebas_apriori-tags-Escenario7|Generar un color valido |Tags|
+| pruebas_apriori-tags-Escenario8|Generar un color invalido |Tags|
+| pruebas_apriori-tags-Escenario9|Generar un nombre de un tag con el limite de caracteres permitidos  |Tags|
+| pruebas_apriori-tags-Escenario10|Generar un nombre de un tag mayor al limite de caracteres permitidos |Tags|
 
 ## Escenario pool de datos (pseudo) aleatorio dinámico 
 
@@ -116,4 +136,14 @@
 | Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 8|Edición de un member con nombre vacio (Pseudoaleatoria) |Members|
 | Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 9|Edición de un member con nombre con caracteres especiales (Pseudoaleatoria)  |Members|
 | Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 10|Edición de un member con email incorrecto (Pseudoaleatoria) |Members|
+| pruebas_pseudoaleatorias-tags-Escenario1|Crear tag con el minimo de caracteres |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario2|Generar una descripcion con el limite de caracteres permitidos  |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario3|Generar una descripcion mayor al limite de caracteres permitidos |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario4|Generar un slug con el minimo de caracteres permitidos |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario5|Generar un slug con el limite de caracteres permitidos  |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario6|Generar un slug mayor al limite de caracteres permitidos |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario7|Generar un color valido |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario8|Generar un color invalido |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario9|Generar un nombre de un tag con el limite de caracteres permitidos  |Tags|
+| pruebas_pseudoaleatorias-tags-Escenario10|Generar un nombre de un tag mayor al limite de caracteres permitidos |Tags|
 
