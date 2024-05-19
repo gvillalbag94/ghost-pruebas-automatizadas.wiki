@@ -31,7 +31,7 @@
 
 | Escenario| Prueba|Módulo|
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
-| pruebas_apriori-Post-scenario_1|Random Data Apriori: Create, Publish and Delete a new Draft with an One character |Post|
+| pruebas_apriori-Post-scenario_1|Random Data Apriori: Create, Publish and Delete a new Draft with  One character |Post|
 | pruebas_apriori-Post-scenario_2|Random Data Apriori: Create, Publish and Delete a new Draft with a word  |Post|
 | pruebas_apriori-Post-scenario_3|Random Data Apriori: Create, Publish and Delete a new Draft with a phrase |Post|
 | pruebas_apriori-Post-scenario_4|Random Data Apriori: Create, Publish and Delete a new Draft with a Number |Post|
