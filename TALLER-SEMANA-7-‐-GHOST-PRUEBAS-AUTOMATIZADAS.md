@@ -33,6 +33,16 @@
 | pruebas_aleatorias-pages-escenario_8|Random Data: Crear una Page con una palabra alfanumerica con caracteres especiales de 15 caracteres |Pages|
 | pruebas_aleatorias-pages-escenario_9|Random Data: Crear una Page con una palabra basada en una url |Pages|
 | pruebas_aleatorias-pages-escenario_10|Random Data: Crear una Page con un emoji aleatoria |Pages|
+| Pruebas aleatorias (Faker) Members Escenario 1|Creacion de un member con nombre y email correctos (Aleatoria) |Members|
+| Pruebas aleatorias (Faker) Members Escenario 2|Creacion de un member con email vacio (Aleatoria)  |Members|
+| Pruebas aleatorias (Faker) Members Escenario 3|Creación de un member con nombre vacio (Aleatoria) |Members|
+| Pruebas aleatorias (Faker) Members Escenario 4|Creación de un member con nombre con caracteres especiales (Aleatoria) |Members|
+| Pruebas aleatorias (Faker) Members Escenario 5|Creación de un member con email incorrecto (Aleatoria)  |Members|
+| Pruebas aleatorias (Faker) Members Escenario 6|Edición de un member con nombre y email correctos (Aleatoria) |Members|
+| Pruebas aleatorias (Faker) Members Escenario 7|Edición de un member con email vacio (Aleatoria) |Members|
+| Pruebas aleatorias (Faker) Members Escenario 8|Edición de un member con nombre vacio (Aleatoria) |Members|
+| Pruebas aleatorias (Faker) Members Escenario 9|Edición de un member con nombre con caracteres especiales (Aleatoria)  |Members|
+| Pruebas aleatorias (Faker) Members Escenario 10|Edición de un member con email incorrecto (Aleatoria) |Members|
 
 
 
@@ -61,6 +71,16 @@
 | pruebas_aleatorias-pages-escenario_8|Data Apriori: Crear una Page con una palabra alfanumerica con caracteres especiales de 15 caracteres |Pages|
 | pruebas_aleatorias-pages-escenario_9|Data Apriori: Crear una Page con una palabra basada en una url |Pages|
 | pruebas_aleatorias-pages-escenario_10|Data Apriori: Crear una Page con un emoji aleatoria |Pages|
+| Pruebas a priori (JSON) Members Escenario 1|Creacion de un member con nombre y email correctos (A priori) |Members|
+| Pruebas a priori (JSON) Members Escenario 2|Creacion de un member con email vacio (A priori)  |Members|
+| Pruebas a priori (JSON) Members Escenario 3|Creación de un member con nombre vacio (A priori) |Members|
+| Pruebas a priori (JSON) Members Escenario 4|Creación de un member con nombre con caracteres especiales (A priori) |Members|
+| Pruebas a priori (JSON) Members Escenario 5|Creación de un member con email incorrecto (A priori)  |Members|
+| Pruebas a priori (JSON) Members Escenario 6|Edición de un member con nombre y email correctos (A priori) |Members|
+| Pruebas a priori (JSON) Members Escenario 7|Edición de un member con email vacio (A priori) |Members|
+| Pruebas a priori (JSON) Members Escenario 8|Edición de un member con nombre vacio (A priori) |Members|
+| Pruebas a priori (JSON) Members Escenario 9|Edición de un member con nombre con caracteres especiales (A priori)  |Members|
+| Pruebas a priori (JSON) Members Escenario 10|Edición de un member con email incorrecto (A priori) |Members|
 
 ## Escenario pool de datos (pseudo) aleatorio dinámico 
 
@@ -86,4 +106,14 @@
 | pruebas_aleatorias-pages-escenario_8|Pseudorandom: Crear una Page con una palabra alfanumerica con caracteres especiales de 15 caracteres |Pages|
 | pruebas_aleatorias-pages-escenario_9|Pseudorandom: Crear una Page con una palabra basada en una url |Pages|
 | pruebas_aleatorias-pages-escenario_10|Pseudorandom: Crear una Page con un emoji aleatoria |Pages|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 1|Creacion de un member con nombre y email correctos (Pseudoaleatoria) |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 2|Creacion de un member con email vacio (Pseudoaleatoria)  |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 3|Creación de un member con nombre vacio (Pseudoaleatoria) |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 4|Creación de un member con nombre con caracteres especiales (Pseudoaleatoria) |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 5|Creación de un member con email incorrecto (Pseudoaleatoria)  |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 6|Edición de un member con nombre y email correctos (Pseudoaleatoria) |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 7|Edición de un member con email vacio (Pseudoaleatoria) |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 8|Edición de un member con nombre vacio (Pseudoaleatoria) |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 9|Edición de un member con nombre con caracteres especiales (Pseudoaleatoria)  |Members|
+| Pruebas Pseudoaleatorias (Mockaroo) Members Escenario 10|Edición de un member con email incorrecto (Pseudoaleatoria) |Members|
 
